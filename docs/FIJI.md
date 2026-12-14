@@ -2,7 +2,7 @@
 
 Choose a segmentation threshold.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -38,7 +38,21 @@ An inclusive 10 through 60 sweep at step 5 gives 11 values. Compare the first an
 
 Example sweep grid for comparing segmentation settings.
 
+### Example output
+
+Eleven thresholds test four blocks with intensities from 50 to 200. Compare the first and last counts to see where the weakest object drops out.
+
+| Combination | threshold | Objects | Flags |
+| --- | --- | --- | --- |
+| 1 | 10 | 4 | UNCALIBRATED |
+| 2 | 15 | 4 | UNCALIBRATED |
+| 11 | 60 | 3 | UNCALIBRATED |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Open **Plugins > New > Macro** in Fiji. Replace the input path. Remove hide_display to inspect the interactive output. Paste the command and choose **Run**.
 

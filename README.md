@@ -1,6 +1,6 @@
 # Object Segmentation Sweep
 
-[**Fiji guide**](docs/FIJI.md) - Choose a segmentation threshold. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+[**Fiji guide**](docs/FIJI.md) - Choose a segmentation threshold. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation) | [Numerical results and CSV](docs/Analysis.md)
 
 Object Segmentation Sweep is an ImageJ/Fiji plugin that shows you what a range of segmentation
 settings does to your objects, side by side, before you commit to one.
